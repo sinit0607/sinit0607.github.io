@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sinit Nakrani, senior Flutter developer and team lead</title>
+<meta name="description" content="Senior Flutter developer and team lead in Surat, India. Calls that ring on a locked phone, live video, per-minute wallets and Node.js backends. Free to join from February 2027.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Sinit Nakrani, senior Flutter developer and team lead">
+<meta property="og:description" content="I build the hard parts of mobile apps. Free to join from February 2027, remote or in Surat.">
+<meta property="og:url" content="https://sinit0607.github.io/">
+<meta property="og:image" content="https://sinit0607.github.io/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Sinit Nakrani. I build the hard parts of mobile apps.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300..700&family=JetBrains+Mono:wght@400&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--ink:#000;--canvas:#fff;--soft:#f7f7f5;--hair:#e6e6e6;--lime:#dceeb1;--lilac:#c5b0f4;--cream:#f4ecd6;--mint:#c8e6cd;--coral:#f3c9b6;--navy:#1f1d3d;--ok:#1ea64a;--sans:"Inter","SF Pro Display",system-ui,Helvetica,sans-serif;--mono:"JetBrains Mono","SF Mono",Menlo,monospace}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--canvas);color:var(--ink);font:320 18px/1.45 var(--sans);letter-spacing:-.26px;font-kerning:normal;-webkit-font-smoothing:antialiased}
+h1,h2,h3,p{margin:0}a{color:inherit}
+.wrap{max-width:1280px;margin:0 auto;padding:0 48px}
+.eyebrow{font:400 clamp(14px,1.3vw,18px)/1.3 var(--mono);letter-spacing:.54px;text-transform:uppercase}
+.cap{font:400 12px/1.3 var(--mono);letter-spacing:.6px;text-transform:uppercase}
+.d-xl{font-size:clamp(44px,6.9vw,86px);font-weight:340;line-height:1;letter-spacing:-.02em;text-wrap:balance}
+.d-lg{font-size:clamp(36px,5vw,64px);font-weight:340;line-height:1.1;letter-spacing:-.015em;text-wrap:balance}
+/* Exception to the 26px headline token: 26px would match the subhead text under it. */
+.headline{font-size:clamp(28px,3.1vw,40px);font-weight:540;line-height:1.15;letter-spacing:-.02em;text-wrap:balance}
+.subhead{font-size:clamp(20px,2.1vw,26px);font-weight:340;line-height:1.35;letter-spacing:-.26px}
+.pill{display:inline-flex;align-items:center;min-height:44px;padding:10px 20px;border-radius:50px;font:480 20px/1.4 var(--sans);letter-spacing:-.1px;text-decoration:none;border:0;cursor:pointer;background:var(--ink);color:#fff;transition:transform .12s}
+.pill.sec{background:var(--soft);color:var(--ink)}.pill:active{transform:scale(.97)}
+:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
+.gap{height:96px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.block{border-radius:24px;padding:48px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px;align-items:center}
+.block.full{grid-template-columns:1fr}
+.cols{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px 48px}.block .cols>.subhead,.block .cols>.subhead+.subhead{margin-top:0}
+.block .eyebrow{margin-bottom:20px}.block .subhead{margin-top:20px}.block .subhead+.subhead{margin-top:14px}
+.block a{font-weight:480;text-underline-offset:4px}
+@media (max-width:768px){.wrap{padding:0 24px}.block,.cols{grid-template-columns:1fr}.block{border-radius:0;margin:0 -24px;padding:48px 24px;gap:32px}.gap{height:64px}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+
+.nav{position:sticky;top:0;z-index:9;background:var(--canvas)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;height:56px}
+.nav .me{font-weight:700;font-size:20px;letter-spacing:-.4px;text-decoration:none}
+.nav .links{display:flex;gap:28px;font-size:16px;font-weight:330}
+.nav .links a{text-decoration:none}.nav .links a:hover{text-decoration:underline}
+.nav .cta{display:flex;gap:8px}.nav .pill{padding:6px 16px;font-size:16px}
+.menu{display:none;position:relative}.menu summary{list-style:none}.menu summary::-webkit-details-marker{display:none}
+.menu div{position:absolute;right:0;top:52px;min-width:200px;background:var(--canvas);border:1px solid var(--hair);border-radius:8px;padding:8px}
+.menu div a{display:flex;align-items:center;min-height:44px;padding:0 12px;text-decoration:none}
+@media (max-width:960px){.nav .links,.nav .work{display:none}.menu{display:block}}
+@media (max-width:359px){.nav .me{font-size:17px}.nav .pill{padding:6px 10px}}
+
+.hero{padding:64px 0}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) 280px;gap:64px;align-items:center}
+@media (max-width:900px){.hero .wrap{grid-template-columns:1fr;gap:40px}}
+@media (max-width:768px){.hero{padding:32px 0 48px}.hero .eyebrow{margin-bottom:20px}.hero .lede{margin-top:24px}.hero .cta{margin-top:28px}}
+.hero .eyebrow{margin-bottom:28px}
+.hero h1{max-width:12.5em}
+.hero .lede{font-size:20px;font-weight:330;line-height:1.4;letter-spacing:-.14px;max-width:34em;margin-top:32px}
+.hero .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:36px}
+.facts{background:#000;color:#fff;font-size:16px;font-weight:330;letter-spacing:-.14px}
+.facts ul{list-style:none;margin:0 auto;padding-top:10px;padding-bottom:10px;display:flex;flex-wrap:wrap;gap:4px 16px;justify-content:space-between}
+@media (max-width:1279px){.facts ul{justify-content:flex-start;gap:4px 28px}}
+@media (max-width:768px){.facts ul{padding-top:20px;padding-bottom:20px;gap:8px 28px}}
+
+.intro{padding:96px 0 64px}.intro h2{max-width:14em;margin-top:20px}
+.phone{width:min(280px,100%);margin:0 auto;aspect-ratio:9/18.6;background:#000;border-radius:40px;padding:10px}
+.scr{user-select:none;-webkit-user-select:none;position:relative;height:100%;border-radius:31px;overflow:hidden;background:#111;color:#fff;letter-spacing:0}
+.view{position:absolute;inset:0;display:none;flex-direction:column;align-items:center;padding:40px 18px 22px;text-align:center}
+.scr[data-s="ring"] .v-ring,.scr[data-s="call"] .v-call,.scr[data-s="done"] .v-done{display:flex}
+.v-ring{background:var(--navy)}
+.av{width:88px;height:88px;border-radius:50%;background:#fff;color:#000;display:grid;place-items:center;font-weight:700;font-size:28px;margin:34px 0 14px;position:relative}
+.av::after{content:"";position:absolute;inset:-3px;border-radius:50%;border:2px solid #fff;animation:rng 1.8s ease-out infinite}
+@keyframes rng{to{inset:-30px;opacity:0}}
+.who{font-weight:540;font-size:22px}.sub{font-size:13px;font-weight:330;margin-top:4px}
+.rate{margin-top:14px;background:rgba(255,255,255,.16);padding:7px 11px;border-radius:50px}
+.missed{margin-top:auto;background:#fff;color:#000;border-radius:8px;padding:10px 12px;font-size:12.5px;text-align:left;width:100%;visibility:hidden}
+.missed.on{visibility:visible}
+.btns{display:flex;justify-content:space-around;width:100%;margin-top:14px}
+.rb{border:0;background:none;color:#fff;font:400 12px/1 var(--sans);display:flex;flex-direction:column;align-items:center;gap:8px;cursor:pointer;padding:0}
+.rb i{width:56px;height:56px;border-radius:50%;display:grid;place-items:center}
+.scr :focus-visible{outline-color:#fff;box-shadow:0 0 0 7px #000}
+.rb.acc i{background:var(--ok)}.rb.dec i{background:rgba(255,255,255,.16)}
+.v-call{padding:0;background:#111}
+.video{position:absolute;inset:0;background:var(--lilac);display:grid;place-items:center;transition:all .35s ease;color:#000}
+.video b{font-weight:700;font-size:54px}
+.pip .video{inset:auto 12px 96px auto;width:92px;height:138px;border-radius:8px}
+.pip .video b{font-size:24px}
+.behind{position:absolute;inset:76px 14px 100px;display:flex;flex-direction:column;gap:8px;text-align:left;font-size:12.5px;opacity:0;transition:opacity .3s}
+.pip .behind{opacity:1}
+.behind div{background:#2a2a2a;border-radius:8px;padding:8px 10px;max-width:78%}
+.behind div:nth-child(even){align-self:flex-end;background:#fff;color:#000}
+.hud{position:absolute;top:36px;left:12px;right:12px;display:flex;justify-content:space-between;z-index:2}
+.hud span{background:#000;color:#fff;padding:6px 9px;border-radius:6px;font:400 12px/1 var(--mono);font-variant-numeric:tabular-nums}
+.hud .bal{background:var(--lime);color:#000}
+.ctl{position:absolute;bottom:20px;left:0;right:0;display:flex;justify-content:center;gap:12px;z-index:2}
+.ctl button{width:52px;height:52px;border-radius:50%;border:0;background:#000;color:#fff;font:480 11px/1 var(--sans);cursor:pointer}
+.ctl button.on,.ctl .end{background:#fff;color:#000}
+.v-done{background:#111;justify-content:center;gap:6px}
+.rcpt{width:100%;background:#fff;color:#000;border-radius:8px;padding:16px;text-align:left;font-size:13.5px;margin:14px 0}
+.rcpt div{display:flex;justify-content:space-between;padding:7px 0;border-bottom:1px solid var(--hair);font-variant-numeric:tabular-nums}
+.rcpt div:last-child{border:0;font-weight:700}
+.again{min-height:44px;background:#fff;color:#000;border:0;border-radius:50px;padding:10px 18px;font:480 14px/1.4 var(--sans);cursor:pointer}
+.demo-cap{text-align:center;margin-top:16px}
+
+.tiles{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.tile{background:var(--canvas);border-radius:8px;padding:24px}
+.tile b{display:block;font-size:44px;font-weight:340;letter-spacing:-.02em;line-height:1}
+.tile span{display:block;margin-top:10px;font-size:16px;font-weight:330;letter-spacing:-.14px}
+.tile.wide{grid-column:1/-1}
+.tile ol{margin:12px 0 0;padding-left:1.4em;font-size:20px;font-weight:330;line-height:1.4}.tile li{padding:4px 0 4px 6px}
+
+.code{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);gap:16px;align-items:center}.code pre{align-self:stretch}.code .cap{grid-column:1/-1}
+.code pre{margin:0;background:var(--canvas);border-radius:8px;padding:20px;font:400 13.5px/1.55 var(--mono);letter-spacing:0;overflow-x:auto}
+.block .cols .subhead:first-child{margin-top:0}
+@media (max-width:768px){.code{grid-template-columns:minmax(0,1fr)}.code .arrow{justify-self:center;transform:rotate(90deg)}}
+
+@media (min-width:769px){.flip .checks{order:-1}}
+.checks{list-style:none;margin:0;padding:24px;background:var(--canvas);border-radius:8px;display:grid;gap:0}
+.checks li{display:flex;align-items:center;gap:12px;padding:13px 0;border-bottom:1px solid var(--hair);font-size:18px}
+.checks li:last-child{border:0}
+.checks li::before{content:"";flex:none;width:20px;height:20px;border-radius:50%;background:var(--ok) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20' fill='none' stroke='%23fff' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 10.5l2.8 2.8L14 7.5'/%3E%3C/svg%3E")}
+
+#work{padding:96px 0}
+#work h2{margin:20px 0 48px}
+.index{list-style:none;margin:0;padding:0}
+.index li{display:grid;grid-template-columns:3fr 5fr 3fr 110px;gap:8px 32px;align-items:baseline;padding:24px 0;border-top:1px solid var(--hair)}
+.index h3{font-size:24px;font-weight:700;line-height:1.3;letter-spacing:0;overflow-wrap:anywhere}
+.index p{font-size:16px;font-weight:330;letter-spacing:-.14px}
+.index a{justify-self:end;font-weight:480;font-size:16px;text-underline-offset:4px;padding:11px 0;margin:-11px 0}
+.also{margin-top:32px;font-size:20px;font-weight:330;max-width:44em}
+@media (max-width:960px){.index li{grid-template-columns:1fr}.index a{justify-self:start}}
+
+#experience{scroll-margin-top:80px}
+.navy{background:var(--navy);color:#fff;align-items:start}
+.job{padding:20px 0;border-top:1px solid rgba(255,255,255,.25)}
+.job .cap{margin-bottom:8px}
+.job b{display:block;font-size:22px;font-weight:540;letter-spacing:-.2px}
+.job span{display:block;margin-top:4px;font-size:16px;font-weight:330;letter-spacing:-.14px}
+.tools p{font-size:20px;font-weight:330;line-height:1.45;margin-top:18px}
+.tools b{font-weight:540}
+
+#contact{padding:120px 0 96px}
+#contact .lede{font-size:20px;font-weight:330;max-width:32em;margin-top:28px}
+.mail{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-top:36px}
+#copy{min-width:148px;justify-content:center}
+.mail .addr{padding:8px 0;font-size:clamp(20px,3vw,34px);font-weight:340;letter-spacing:-.02em;overflow-wrap:anywhere;text-underline-offset:6px;margin-right:8px}
+footer{border-top:1px solid var(--hair);padding:32px 0 48px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:12px 32px;justify-content:space-between}
+</style>
+</head>
+<body>
+
+<nav class="nav" aria-label="Main">
+  <div class="wrap">
+    <a class="me" href="#top">Sinit Nakrani</a>
+    <div class="links"><a href="#problems">What I do</a><a href="#work">Work</a><a href="#experience">Experience</a></div>
+    <div class="cta">
+      <a class="pill sec work" href="#work">See work</a>
+      <details class="menu" id="menu"><summary class="pill sec">Menu</summary><div><a href="#problems">What I do</a><a href="#work">Work</a><a href="#experience">Experience</a></div></details>
+      <a class="pill" href="#contact">Hire me</a>
+    </div>
+  </div>
+</nav>
+<main>
+
+<header class="hero" id="top">
+  <div class="wrap">
+    <div>
+      <div class="eyebrow">Senior Flutter developer · Team lead · Surat, India</div>
+      <h1 class="d-xl">I build the hard parts of mobile apps.</h1>
+      <p class="lede">Calls that ring on a locked phone, live video, wallets that bill by the minute, and an engine that turns visual designs into Flutter code. I also write the Node.js backend, so one person can own a feature from API to app store.</p>
+      <div class="cta"><a class="pill" href="#contact">Hire me</a><a class="pill sec" href="#problems">What I do</a></div>
+    </div>
+    <div class="demo">
+      <div class="phone">
+        <div class="scr" id="scr" data-s="ring">
+          <div class="view v-ring">
+            <div class="cap">Incoming video call</div>
+            <div class="av">SN</div>
+            <div class="who">Sinit Nakrani</div>
+            <div class="sub">Senior Flutter Developer</div>
+            <div class="rate cap">6 credits / min</div>
+            <div class="missed" id="missed"><b>Missed call</b><br>Ringing again. Push woke the app from a killed state.</div>
+            <div class="btns">
+              <button class="rb dec" id="dec" type="button"><i><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></i>Decline</button>
+              <button class="rb acc" id="acc" type="button"><i><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></i>Accept</button>
+            </div>
+          </div>
+          <div class="view v-call" id="call">
+            <div class="behind"><div>Can you start in February?</div><div>Yes. Send me the role.</div><div>Sharing it now.</div></div>
+            <div class="video"><b>SN</b></div>
+            <div class="hud"><span id="tm">00:00</span><span class="bal" id="bal">120.0 cr</span></div>
+            <div class="ctl">
+              <button type="button" id="mute" aria-pressed="false">Mute</button>
+              <button type="button" id="pipb" aria-pressed="false" aria-label="PiP, picture in picture">PiP</button>
+              <button type="button" class="end" id="end">End</button>
+            </div>
+          </div>
+          <div class="view v-done">
+            <div class="who">Call ended</div>
+            <div class="rcpt">
+              <div><span>Duration</span><span id="r-d">00:00</span></div>
+              <div><span>Rate</span><span>6 cr / min</span></div>
+              <div><span>Wallet left</span><span id="r-b">120.0 cr</span></div>
+              <div><span>Charged</span><span id="r-c">0.0 cr</span></div>
+            </div>
+            <button class="again" id="again" type="button">Call again</button>
+          </div>
+        </div>
+      </div>
+      <p class="sr" role="status" id="say"></p>
+      <p class="cap demo-cap">Working demo with sample numbers. Accept, try PiP, end the call.</p>
+    </div>
+  </div>
+</header>
+<div class="facts">
+  <ul class="wrap"><li>50+ apps shipped</li><li>Top Rated on Upwork</li><li>100% job success</li><li>Leads a team of 5</li><li>Own package on pub.dev</li><li>Free from February 2027</li><li>Remote or Surat</li></ul>
+</div>
+
+<section class="intro" id="problems">
+  <div class="wrap">
+    <div class="eyebrow">What I do for a company</div>
+    <h2 class="d-lg">Four problems you can hand me on day one.</h2>
+  </div>
+</section>
+
+<div class="wrap">
+  <div class="block full" style="background:var(--lilac)">
+    <div>
+      <div class="eyebrow">Solved on Talk and Relax</div>
+      <h3 class="headline">Our calls don’t ring when the app is closed.</h3>
+    </div>
+    <div class="cols">
+      <p class="subhead">I made incoming calls ring on a killed app on both platforms: CallKit and VoIP pushes on iOS, foreground services on Android, and push handling for every app state without duplicate notifications.</p>
+      <p class="subhead">I worked around the phone makers that kill background apps, added Picture-in-Picture, then published the pattern as my own package, <a href="https://pub.dev/packages/call_kit_for_zego">call_kit_for_zego</a>.</p>
+    </div>
+  </div>
+</div>
+<div class="gap"></div>
+
+<div class="wrap">
+  <div class="block" style="background:var(--mint)">
+    <div>
+      <div class="eyebrow">Solved on LOOISA · EWIWA GmbH, Germany</div>
+      <h3 class="headline">We need live video and payments in one app.</h3>
+      <p class="subhead">On LOOISA, people consult advisors over chat, voice, video and live streams, and pay from a credit wallet. Advisors get paid out. I built the Flutter app and the Node.js backend on MongoDB and AWS.</p>
+    </div>
+    <div class="tiles">
+      <div class="tile"><b>81</b><span>languages supported</span></div>
+      <div class="tile"><b>4</b><span>ways to talk: chat, voice, video, live stream</span></div>
+      <div class="tile wide"><div class="cap">Money flow</div><ol><li>User buys credits</li><li>Wallet is charged per minute</li><li>Advisor is paid out</li></ol></div>
+    </div>
+  </div>
+</div>
+<div class="gap"></div>
+
+<div class="wrap">
+  <div class="block full" style="background:var(--lime)">
+    <div>
+      <div class="eyebrow">Solved at RedoQ · Kuick Studio</div>
+      <div class="cols">
+        <h3 class="headline">We need someone who knows Flutter all the way down, and can lead.</h3>
+        <div>
+          <p class="subhead">Kuick Studio is a zero-code, drag-and-drop app builder made in Flutter for Android, iOS, web and desktop. I lead its Export team: 5 developers inside a 40+ person product team.</p>
+          <p class="subhead">We built the JSON-to-Dart engine that turns a visually designed app into a complete, standalone Flutter project, with UI, business logic and architecture.</p>
+        </div>
+      </div>
+    </div>
+    <div class="code">
+      <pre>{
+  "type": "Column",
+  "children": [
+    {
+      "type": "Text",
+      "data": "Welcome"
+    },
+    {
+      "type": "Button",
+      "label": "Continue",
+      "onTap": "login"
+    }
+  ]
+}</pre>
+      <svg class="arrow" viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg>
+      <pre>Column(
+  children: [
+    const Text('Welcome'),
+    FilledButton(
+      onPressed: controller.login,
+      child: const Text('Continue'),
+    ),
+  ],
+)</pre>
+      <p class="cap">Illustration of the idea, not production code</p>
+    </div>
+  </div>
+</div>
+<div class="gap"></div>
+
+<div class="wrap">
+  <div class="block flip" style="background:var(--coral)">
+    <div>
+      <div class="eyebrow">Proof: ListPro AI · Social Toolkit</div>
+      <h3 class="headline">We need someone who ships without hand-holding.</h3>
+      <p class="subhead">I have taken my own products from idea to paying customers alone. ListPro AI has paying sellers.</p>
+      <p class="subhead">So I think about your product the way an owner does.</p>
+    </div>
+    <ul class="checks">
+      <li>Product and UI design</li>
+      <li>Flutter app, Android and iOS</li>
+      <li>Node.js backend and database</li>
+      <li>Payments: Stripe and Razorpay</li>
+      <li>React admin panels</li>
+      <li>Store release, including a resolved App Store rejection</li>
+    </ul>
+  </div>
+</div>
+
+<section id="work">
+  <div class="wrap">
+    <div class="eyebrow">Work</div>
+    <h2 class="d-lg">What I have built.</h2>
+    <ul class="index">
+      <li><h3>LOOISA</h3><p>Advisor marketplace with calls, live streams and payouts. Flutter app and backend by me.</p><div class="cap">Flutter · Node.js · MongoDB · AWS · ZegoCloud</div></li>
+      <li><h3>Talk and Relax</h3><p>Emotional support by text, audio or video, paid per minute. Freelance project.</p><div class="cap">Flutter · ZegoCloud · Socket.IO · Firebase · Razorpay</div></li>
+      <li><h3>ListPro AI</h3><p>My SaaS. Writes complete Amazon and Flipkart listings, with images and the upload file, from competitor analysis.</p><div class="cap">Flutter · Node.js · MongoDB Atlas · LLM APIs</div></li>
+      <li><h3>Social Toolkit</h3><p>My Android app. Seven social tools in one: status saver, direct chat, compressors, bio and DP makers, doc scan.</p><div class="cap">Flutter · BLoC · Material 3 · Firebase · AdMob</div></li>
+      <li><h3>call_kit_for_zego</h3><p>My open-source Flutter package for native incoming-call screens with ZegoCloud.</p><div class="cap">Dart · Flutter plugin</div><a href="https://pub.dev/packages/call_kit_for_zego" aria-label="call_kit_for_zego on pub.dev">pub.dev</a></li>
+      <li><h3>Kuick Studio</h3><p>RedoQ’s zero-code app builder. I lead the Export team. Not yet publicly released.</p><div class="cap">Flutter · Dart · Code generation</div></li>
+    </ul>
+    <p class="also">Also shipped: TaxPivott, Lingopanda (1M+ learners), BidMandi, DCGpac, Dopoxy, Bamboo Bubble, Go Restro, Mylopaws, Pocket Giving, All Out and Emoji Battery Status Bar.</p>
+  </div>
+</section>
+
+<div class="wrap" id="experience">
+  <div class="block navy">
+    <div>
+      <div class="eyebrow">Experience</div>
+      <h2 class="d-lg" style="margin-bottom:28px">Where I learned it.</h2>
+      <div class="job"><div class="cap">Jul 2025 – Jan 2027</div><b>Senior Flutter Developer and Export Team Lead, RedoQ</b><span>Kuick Studio, a zero-code Flutter app builder. Led 5 developers and built its JSON-to-Dart code generation engine.</span></div>
+      <div class="job"><div class="cap">Ongoing</div><b>Freelance, Upwork</b><span>Top Rated, 100% Job Success. MVPs, debugging, push notifications, iOS releases.</span></div>
+      <div class="job"><div class="cap">Earlier</div><b>Flutter developer</b><span>DhruvTara Software Systems, Mavani Solution, Codelog Infotech, SkyWalk Infotech, Hash Technocrats.</span></div>
+      <div class="job"><div class="cap">2021</div><b>BCA</b><span>Veer Narmad South Gujarat University, Surat.</span></div>
+    </div>
+    <div class="tools">
+      <div class="eyebrow">What I use</div>
+      <p><b>App:</b> Flutter, Dart, code generation, BLoC, Material 3, Firebase, FCM, deep links, AdMob.</p>
+      <p><b>Real-time and device:</b> ZegoCloud, Socket.IO, CallKit and VoIP, Picture-in-Picture, foreground services, BLE, GPS.</p>
+      <p><b>Backend:</b> Node.js, REST APIs, MongoDB, AWS, Python, Celery, Redis.</p>
+      <p><b>Money and release:</b> Stripe, Razorpay, wallets and payouts, Google Play and App Store releases.</p>
+    </div>
+  </div>
+</div>
+
+<section id="contact">
+  <div class="wrap">
+    <div class="eyebrow">Contact</div>
+    <h2 class="d-xl" style="margin-top:24px">Send me the role.</h2>
+    <p class="lede">I'm free to join from February 2027, remote or in Surat. Email the job description and I'll reply the same day with my resume.</p>
+    <div class="mail">
+      <a class="addr" id="addr" href="mailto:sinitnakrani0607@gmail.com">sinitnakrani0607@gmail.com</a>
+      <button class="pill" id="copy" type="button">Copy email</button>
+      <a class="pill sec" href="https://www.linkedin.com/in/sinit-nakrani-6b6ab0215/">LinkedIn</a>
+      <a class="pill sec" href="https://github.com/sinit0607">GitHub</a>
+    </div>
+  </div>
+</section>
+</main>
+<footer><div class="wrap cap"><span>Sinit Nakrani</span><span>Senior Flutter Developer · Surat, India</span></div></footer>
+
+<script>
+const $=id=>document.getElementById(id),scr=$('scr'),call=$('call'),say=m=>$('say').textContent=m;
+let t=0,bal=120,timer,missed,began=0;
+const fmt=s=>String(Math.floor(s/60)).padStart(2,'0')+':'+String(s%60).padStart(2,'0');
+function paint(){$('tm').textContent=fmt(t);$('bal').textContent=bal.toFixed(1)+' cr'}
+function show(view,focus,msg){scr.dataset.s=view;$(focus).focus({preventScroll:true});say(msg)}
+function toggle(b,on){b.classList.toggle('on',on);b.setAttribute('aria-pressed',on)}
+$('acc').addEventListener('click',()=>{
+  t=0;bal=120;paint();call.classList.remove('pip');toggle($('pipb'),false);toggle($('mute'),false);
+  clearTimeout(missed);$('missed').classList.remove('on');
+  began=Date.now();show('call','mute','Call connected');
+  clearInterval(timer);
+  timer=setInterval(()=>{t++;bal=Math.max(0,120-t/10);paint();if(bal<=0)finish()},1000);
+});
+function finish(){
+  clearInterval(timer);
+  $('r-d').textContent=fmt(t);$('r-b').textContent=bal.toFixed(1)+' cr';$('r-c').textContent=(120-bal).toFixed(1)+' cr';
+  show('done','again','Call ended');
+}
+// End sits where Accept was, so a double-click must not hang up.
+$('end').addEventListener('click',()=>{if(Date.now()-began>600)finish()});
+$('again').addEventListener('click',()=>show('ring','acc','Incoming video call'));
+$('pipb').addEventListener('click',e=>toggle(e.currentTarget,call.classList.toggle('pip')));
+$('mute').addEventListener('click',e=>toggle(e.currentTarget,!e.currentTarget.classList.contains('on')));
+$('dec').addEventListener('click',()=>{
+  clearTimeout(missed);$('missed').classList.add('on');say('Missed call. Ringing again.');
+  missed=setTimeout(()=>{$('missed').classList.remove('on');say('')},3000);
+});
+
+const menu=$('menu');
+menu.addEventListener('click',e=>{if(e.target.closest('a'))menu.open=false});
+document.addEventListener('click',e=>{if(!menu.contains(e.target))menu.open=false});
+menu.addEventListener('keydown',e=>{if(e.key==='Escape'){menu.open=false;menu.querySelector('summary').focus()}});
+
+const copy=$('copy');let copied;
+copy.addEventListener('click',async()=>{
+  try{await navigator.clipboard.writeText('sinitnakrani0607@gmail.com');copy.textContent='Copied';say('Email address copied')}
+  catch(e){getSelection().selectAllChildren($('addr'));copy.textContent='Selected';say('Copy failed. The email address is selected, copy it from there.')}
+  clearTimeout(copied);copied=setTimeout(()=>copy.textContent='Copy email',2000);
+});
+</script>
+</body>
+</html>
